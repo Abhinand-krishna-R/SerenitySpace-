@@ -1,0 +1,65 @@
+name: serenityspace
+description: "A new Flutter project."
+publish_to: 'none' # Prevents accidental publishing
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+  # Firebase Versions 
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.18.0
+  cloud_firestore: ^4.15.0
+  firebase_auth_web: ^5.11.0
+
+  # Utilities
+  intl: ^0.19.0
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+  # ⭐ Launcher Icons dependency
+  flutter_launcher_icons: "^0.13.1" 
+
+flutter:
+  uses-material-design: true
+  
+  # ⭐ ADD THIS SECTION ⭐
+  # This allows your code (Image.asset) to see the files in the assets folder
+  assets:
+   - assets/applogo.png
+   - assets/profile_icon.png
+# -----------------------------------------------------------
+# ⭐ APP ICON CONFIGURATION
+# -----------------------------------------------------------
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  # This uses the file in your root folder to generate icons
+  image_path: "applogo.png" 
+  min_sdk_android: 21 
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "applogo.png"
+    background_color: "#673AB7"
+    theme_color: "#673AB7"
+  windows:
+    generate: true
+    image_path: "applogo.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "applogo.png"

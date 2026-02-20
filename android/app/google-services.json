@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "128852745549",
+    "project_id": "serenityspcae-abhinand",
+    "storage_bucket": "serenityspcae-abhinand.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128852745549:android:0411fa97fbed9ac0abeb04",
+        "android_client_info": {
+          "package_name": "com.example.serenityspace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXKp4FZn1_GOtPTOeTM-4IPJ692GnM_Nw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
